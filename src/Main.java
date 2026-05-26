@@ -1,8 +1,11 @@
-import br.com.Carro;
+import br.com.Aluno;
+import br.com.Professor;
 
 public class Main {
     public static void main(String[] args) {
-        Carro carro = new Carro("Carro A", 2003);
-        carro.ligar();
+        Aluno aluno = new Aluno("Eder", 25,123);
+        aluno.apresentar();
+        Professor professor = new Professor("Diego", 35, "POO");
+        professor.apresentar();
     }
 }
