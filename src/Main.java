@@ -1,12 +1,14 @@
+import java.math.BigDecimal;
+
 public class Main {
     public static void main(String[] args) {
-        Integer a = 127;
-        Integer b = 127;
-        System.out.println(a == b);
-        Integer c = 200;
-        Integer d = 200;
-        System.out.println("Pula linha");
-        System.out.println(c == d);
-        System.out.println(c.equals(d));
+        BigDecimal produto = new BigDecimal("49.90");
+        BigDecimal desconto = produto.multiply(new BigDecimal("0.05"));
+        BigDecimal valorTotal = produto.multiply(new BigDecimal("3"));
+        BigDecimal descontoTotal = desconto.multiply(new BigDecimal("3"));
+
+        BigDecimal produtoTotal = valorTotal.subtract(descontoTotal);
+
+        System.out.println("Produto Total: " + produtoTotal);
     }
 }
